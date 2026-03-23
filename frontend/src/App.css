@@ -1,0 +1,132 @@
+/* Reseta as margens padrão do navegador e centraliza o app na tela */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+  background-color: #e5ddd5;
+  /* Cor de fundo externa clássica */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container principal simulando a tela de um celular ou modal */
+.container-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 30rem;
+  justify-content: center;
+  /* Altura do chat */
+  background-color: #efeae2;
+  /* Fundo interno estilo WhatsApp */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  /* Corta o que passar das bordas arredondadas */
+}
+
+/* Título superior (Header verde) */
+.container-main h2 {
+  margin: 0;
+  padding: 16px;
+  background-color: #00a884;
+  /* Verde clássico */
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+/* Área de rolagem das mensagens */
+.messages {
+  flex: 1;
+  /* Faz a área de mensagens empurrar o formulário lá pra baixo */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  /* Adiciona barra de rolagem só nas mensagens */
+}
+
+/* Estilo base para os balões de mensagem */
+.minha-mensagem,
+.outra-mensagem {
+  max-width: 75%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  margin: 0;
+  word-wrap: break-word;
+  /* Quebra palavras muito grandes */
+}
+
+/* O balão verde que você enviou */
+.minha-mensagem {
+  align-self: flex-end;
+  /* Joga a mensagem pra direita */
+  background-color: #d9fdd3;
+  border-top-right-radius: 0;
+  /* Faz aquele 'biquinho' do balão */
+}
+
+/* O balão branco que você recebeu */
+.outra-mensagem {
+  align-self: flex-start;
+  /* Joga a mensagem pra esquerda */
+  background-color: #ffffff;
+  border-top-left-radius: 0;
+}
+
+/* Formulário de digitação (Footer) */
+form {
+  display: flex;
+  padding: 12px;
+  background-color: #f0f2f5;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Campo de texto */
+form input {
+  flex: 1;
+  /* Ocupa todo o espaço que sobrar */
+  padding: 12px 16px;
+  border: none;
+  border-radius: 24px;
+  /* Bem arredondado */
+  font-size: 1rem;
+  outline: none;
+}
+
+form input:focus {
+  box-shadow: inset 0 0 0 1px #00a884;
+}
+
+/* Botão de Enviar */
+form button {
+  background-color: #00a884;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  /* Botão redondo */
+  width: 45px;
+  height: 45px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form button:hover {
+  background-color: #008f6f;
+}
