@@ -43,6 +43,8 @@ html {
 
 /* Área de rolagem das mensagens */
 .messages {
+  max-width: 40rem;
+  max-height: 20rem;
   flex: 1;
   /* Faz a área de mensagens empurrar o formulário lá pra baixo */
   padding: 20px;

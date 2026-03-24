@@ -1,10 +1,10 @@
 import { useEffect, useState, useRef } from 'react';
+import { IconSend2 } from '@tabler/icons-react';
 import './App.css';
 
 function App() {
   const [inputValue, setInputValue] = useState<string>(''); // Para o input
   const [messages, setMessages] = useState<any[]>([]);      // Para a lista de mensagens
-  const [isMe, setIsMe] = useState<boolean>(false);
   const socketRef = useRef<WebSocket | null>(null);         // Para guardar o socket
 
   useEffect(() => {
@@ -71,7 +71,7 @@ function App() {
           placeholder='Sua mensagem...'
           onChange={(e) => setInputValue(e.target.value)}
         />
-        <button type="button" onClick={sendMessage}>enviar</button>
+        <button type="button" onClick={sendMessage}><IconSend2 size={20} /></button>
       </form>
     </main>
   );
